@@ -1,9 +1,9 @@
 ### 👋 Hi, I'm Jasper (Jiapeng Pei)
 
-I'm a software engineer at Microsoft, where I build AI agents inside Microsoft Teams. My main work is on two of them:
+I'm a software engineer at Microsoft, where I build AI agents inside Microsoft Teams. My main work is on two of them, introduced in [Microsoft's launch post](https://www.microsoft.com/en-us/copilot/blog/2025/09/18/microsoft-365-copilot-enabling-human-agent-teams/):
 
-- **[Facilitator](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/keep-meetings-focused-and-productive-with-facilitator-in-teams/4456029)**, which keeps meetings on track with real-time notes and action items
-- **[Channel Agent](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/introducing-channel-agent-in-teams/4455451)**, an AI teammate for Teams channels
+- **Facilitator** ([demo](https://www.youtube.com/watch?v=biWymgItJ_I&t=394s)): an AI agent for Teams meetings that prepares agendas, takes notes in real time, keeps discussions on track, and turns decisions into follow-up tasks
+- **Channel Agent** ([demo](https://www.youtube.com/watch?v=biWymgItJ_I&t=287s)): an AI teammate for each Teams channel that draws on its conversations and meetings to answer questions, summarize threads, and draft status reports
 
 I work across the full agent development lifecycle:
 
