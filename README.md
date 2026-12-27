@@ -9,13 +9,13 @@ I work across the full agent development lifecycle:
 
 - **Orchestration:** multi-agent delegation, reusable skills and scheduled workflows
 - **Evaluation:** LLM-as-Judge scoring of tool selection, parameters and execution quality
-- **Responsible AI:** sensitivity-label propagation and privacy protection across agents
+- **Responsible AI:** tenant-specific policies and rules for multi-tenant agents, sensitivity-label propagation and privacy protection
 - **Backend and reliability:** distributed services on Azure, authorization, failure recovery, monitoring and staged rollout
 - **Product:** turning Teams and Power Automate capabilities into skills people can use in natural language
 
 ### ⚡ Open-source LLM inference
 
-Outside of work, I contribute to open-source LLM inference, focusing on two areas: **request routing** and **KV cache management**.
+Outside of work, I contribute to [vLLM](https://github.com/vllm-project/vllm).
 
 **What I'm working on now:** [load-aware routing in vLLM Router](https://github.com/vllm-project/router/pull/796) (![PR status](https://img.shields.io/github/pulls/detail/state/vllm-project/router/796?label=)). When several routers or clients share the same workers, a router that counts only its own requests can pick a worker that is already overloaded. This opt-in feature reads each worker's real queue from vLLM's scheduler metrics instead.
 
@@ -23,8 +23,6 @@ Outside of work, I contribute to open-source LLM inference, focusing on two area
 |---|---|---|
 | Always on one worker | 39% → **0%** | 3.5 s → **45 ms** |
 | Switches workers every 11 s | 40% → **20%** | 2.8 s → **2.0–2.4 s** |
-
-<sub>Synthetic benchmark: two Qwen3-0.6B workers sharing one GPU, 3 runs per setting. It shows that the mechanism works, not what to expect in production. With no hidden traffic there was no gain, and a small overhead can't be ruled out.</sub>
 
 Projects I'm working on:
 
@@ -41,4 +39,4 @@ An offline-first .NET reference implementation for governing sensitive data befo
 
 ### 🌱 Beyond code
 
-Value investing, strength training, and reading.
+Value investing, strength training, and reading. Warren Buffett and Charlie Munger are my teachers from afar: they taught me the wisdom of time, patience, rationality and integrity.
