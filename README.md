@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Jasper (Jiapeng Pei)
 
-I'm a software engineer on the Teams Core AI team at Microsoft, where I build AI agents used inside Microsoft Teams. My main work is on two of them:
+I'm a software engineer at Microsoft, where I build AI agents inside Microsoft Teams. My main work is on two of them:
 
 - **[Facilitator](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/keep-meetings-focused-and-productive-with-facilitator-in-teams/4456029)**, which keeps meetings on track with real-time notes and action items
 - **[Channel Agent](https://techcommunity.microsoft.com/blog/microsoft365insiderblog/introducing-channel-agent-in-teams/4455451)**, an AI teammate for Teams channels
