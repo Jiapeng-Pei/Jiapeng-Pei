@@ -39,4 +39,6 @@ An offline-first .NET reference implementation for governing sensitive data befo
 
 ### 🌱 Beyond code
 
-Value investing, strength training, and reading. Warren Buffett and Charlie Munger are my teachers from afar: they taught me the wisdom of time, patience, rationality and integrity.
+Value investing, strength training, and reading. 
+
+Warren Buffett and Charlie Munger are my teachers from afar: they taught me the wisdom of time, patience, rationality and integrity.
